@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/png" href="imagem/claro sem fundo.png">
+    <title>LumeTech's</title>
+
+    <style>
+        /* ===== CONFIGURAÇÃO GERAL ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: linear-gradient(to bottom, #051C3B, #073566);
+    color: white;
+}
+
+/* ===== IMAGENS DENTRO DE .texto ===== */
+.texto img {
+    width: 100%;
+    border: 3px solid #D9A441;
+    border-radius: 8px;
+    display: block;
+    margin: 20px auto;
+}
+
+/* ===== HEADER SUPERIOR ===== */
+.top-header {
+    width: 100%;
+    background: #062447;
+    padding: 10px 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border-bottom: 3px solid #D9A441;
+}
+
+.logo img {
+    width: 50px;
+}
+
+/* ===== BOTÃO CADASTRAR-SE ===== */
+.user-area a {
+    background: #F4C56A;
+    padding: 10px 18px;
+    border-radius: 20px;
+    color: #000;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.user-area a:hover {
+    background: #ffd686;
+}
+
+/* ===== MENU ===== */
+nav {
+    width: 100%;
+    background: #062447;
+    border-top: 3px solid #D9A441;
+    border-bottom: 3px solid #D9A441;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    padding: 12px 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #F4C56A;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: white;
+}
+
+/* ===== TÍTULO DA SEÇÃO ===== */
+.faixa {
+    text-align: center;
+    color: #F4C56A;
+    margin-top: 40px;
+    font-size: 32px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* ===== SEÇÃO PRINCIPAL ===== */
+section {
+    padding: 30px;
+    text-align: center;
+}
+
+section img {
+    width: 100%;
+    border: 3px solid #D9A441;
+    border-radius: 8px;
+    display: block;
+    margin: 20px auto;
+
+    /* sombra dupla */
+    box-shadow:
+        0 0 12px rgba(217, 164, 65, 0.5),
+        0 4px 18px rgba(0, 0, 0, 0.45);
+
+    transition: transform 0.4s ease,
+                box-shadow 0.4s ease,
+                filter 0.4s ease;
+}
+
+section img:hover {
+    transform: scale(1.02);
+    filter: brightness(1.07) contrast(1.05);
+    box-shadow:
+        0 0 18px rgba(217, 164, 65, 0.7),
+        0 6px 25px rgba(0, 0, 0, 0.55);
+}
+
+/* ===== CONTAINER DE IMAGENS ===== */
+.container2 {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap; /* IMPORTANTE para responsividade */
+}
+
+.container2 img {
+    width: 30%;
+    border-radius: 8px;
+    border: 3px solid #D9A441;
+    display: block;
+    margin: 0 auto;
+
+    box-shadow:
+        0 0 10px rgba(217, 164, 65, 0.45),
+        0 4px 15px rgba(0, 0, 0, 0.4);
+
+    transition: transform 0.4s ease,
+                box-shadow 0.4s ease,
+                filter 0.4s ease;
+}
+
+.container2 img:hover {
+    transform: scale(1.03);
+    filter: brightness(1.08) contrast(1.05);
+    box-shadow:
+        0 0 20px rgba(217, 164, 65, 0.75),
+        0 8px 28px rgba(0, 0, 0, 0.55);
+}
+
+/* ===== MAPA ===== */
+iframe {
+    width: 80%;
+    height: 350px;
+    border: 3px solid #D9A441;
+    border-radius: 8px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    margin-top: 40px;
+    background: #062447;
+    padding: 30px 20px;
+    border-top: 3px solid #D9A441;
+    text-align: center;
+}
+
+footer .contato {
+    color: white;
+}
+
+footer .contato input {
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+footer submit, footer button {
+    background: #F4C56A;
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: none;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+footer .icon {
+    width: 30px;
+}
+
+/* ========== RESPONSIVIDADE ========== */
+@media (max-width: 900px) {
+    nav ul {
+        gap: 25px;
+    }
+
+    .container2 img {
+        width: 45%;
+    }
+}
+
+@media (max-width: 600px) {
+    .top-header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    .container2 {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .container2 img {
+        width: 80%;
+    }
+
+    iframe {
+        width: 100%;
+        height: 260px;
+    }
+}
+
+@media (max-width: 400px) {
+    .user-area a {
+        padding: 8px 14px;
+        font-size: 14px;
+    }
+}
+
+    </style>
+</head>
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LumeTech</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <header class="top-header">
+
+        <div class="logo">
+            <img src="imagem/claro sem fundo.png" alt="Logo LumeTech">
+        </div>
+
+
+        <div class="user-area">
+
+            <div class="login">
+                <div>
+                    <a href="CadastroLume.html">Cadastre-se</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav>
+                <ul>
+                    <li><a href="#servicos">HABILIDADES</a></li>
+                    <li><a href="#localizacao">LOCALIZAÇÃO</a></li>
+                    <li><a href="#contato">CONTATO</a></li>
+                </ul>
+            </nav>
+
+
+    <section style="padding: 40px; text-align: center;">
+        <h1>Bem-vindo à LumeTech</h1>
+        <p>Inovação, tecnologia e performance.</p>
+    </section>
+
+    <div class="texto">
+        <img src="imagem/1texto.jpg">
+    </div>
+
+    <section id="servicos">
+            <h1 class="faixa">Habilidades</h1>
+            
+            <br/><br/>          
+            
+            <div class="container2">
+                <img src="imagem/fundolampada1.jpg">
+                <img src="imagem/fundo lampada2.jpg">
+            </div>
+
+            <br></br>
+                    
+            <div class="container2">
+                <img src="imagem/s1.jpg">
+                <img src="imagem/s2.jpg">
+                <img src="imagem/s3.jpg">
+            </div>
+
+        </section>
+
+         <section id="localizacao">
+                <h1 class="faixa">Localização</h1>
+                   
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7316.653187618172!2d-46.73103962454751!3d-23.520753060101825!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94cef8c1d7fd100d%3A0x9eac09850046cfa4!2sR.%20Guaip%C3%A1%2C%20678%20-%20Vila%20Leopoldina%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2005089-000!5e0!3m2!1spt-BR!2sbr!4v1748887714354!5m2!1spt-BR!2sbr" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                
+            </section>
+
+             <section id="contato">
+                <h1 class="faixa">Contato</h1>
+            </section>
+
+<footer>
+                <div class="contato">
+                    <p>Newsletter</p>
+                    <label for="email">Email:</label>
+                    <input type="email" name="txtemail" id="txtemail" placeholder="Email" required maxlength="30"/>
+                    <submit>Inscreva-se</submit>
+
+                    <div class="whatsapp">
+                        <img src="imagem/icons8-whatsapp-48.png" class="icon">
+                        <p>(11) 91000-2000</p>
+                    </div>
+                    
+                    <div class="instagram">
+                        <img src="imagem/icons8-instagram-48.png" class="icon">
+                        <p>@lume_techs</p>
+                    </div>
+    
+                    <div class="facebook">
+                        <img src="imagem/icons8-facebook-novo-48.png" class="icon">
+                        <p>@lume_techs</p>
+                      </div>
+                </div>
+
+                
+                <br></br>
+                
+                <h5>&copy; - 2025 todos os direitos reservados</h5>
+            </footer>
+         
+        </body>
+    </html>

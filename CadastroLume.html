@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="imagem/claro sem fundo.png">
+    <title>Cadastro</title>
+
+    <style>
+        /* ====================== RESET ====================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ====================== FUNDO ====================== */
+body {
+    background: linear-gradient(to bottom, #D9A441, #F5BF4B);
+    padding: 20px;
+}
+
+/* ====================== FORMULÁRIO ====================== */
+form {
+    background: #0C2E47;
+    width: 40%;
+    margin: 5% auto;
+    padding: 30px 25px;
+
+    border-radius: 16px;
+    color: white;
+    text-align: center;
+
+    /* sombra */
+    box-shadow: 
+        0 0 10px rgba(0, 0, 0, 0.3),
+        0 6px 20px rgba(0, 0, 0, 0.4);
+
+    border: 3px solid #D9A441;
+}
+
+/* Espaço entre inputs */
+form input {
+    margin-top: 12px;
+}
+
+/* ====================== CAMPOS ====================== */
+input[type=text],
+input[type=email],
+input[type=number],
+input[type=password] {
+    width: 85%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 2px solid #D9A441;
+    background: #13395C;
+    color: white;
+
+    transition: 0.3s;
+}
+
+input[type=text]:focus,
+input[type=email]:focus,
+input[type=number]:focus,
+input[type=password]:focus {
+    outline: none;
+    background: #194b78;
+    border-color: #f4c56a;
+    box-shadow: 0 0 8px rgba(244, 197, 106, 0.6);
+}
+
+/* ====================== BOTÕES ====================== */
+button,
+input[type=reset],
+input[type=submit],
+input[type=button] {
+    padding: 10px 18px;
+    font-size: 1rem;
+    margin: 10px 5px;
+
+    border-radius: 10px;
+    border: 2px solid #D9A441;
+
+    background: #F4C56A;
+    color: black;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover,
+input[type=reset]:hover,
+input[type=submit]:hover,
+input[type=button]:hover {
+    background: #ffe2a1;
+    transform: scale(1.04);
+    box-shadow: 0 0 10px rgba(244, 197, 106, 0.8);
+}
+
+/* ====================== RESPONSIVIDADE ====================== */
+@media (max-width: 900px) {
+    form {
+        width: 55%;
+    }
+}
+
+@media (max-width: 600px) {
+    form {
+        width: 80%;
+    }
+
+    input[type=text],
+    input[type=email],
+    input[type=number],
+    input[type=password] {
+        width: 92%;
+    }
+}
+
+@media (max-width: 400px) {
+    form {
+        width: 95%;
+        padding: 25px 15px;
+    }
+
+    button,
+    input[type=reset],
+    input[type=submit],
+    input[type=button] {
+        width: 90%;
+    }
+}
+
+    </style>
+</head>
+<body id="bodyCrud">
+    <form name="form1" method="post" action="crudCadastroLume.php" id="formCrud"> 
+
+
+    <h1 id="h1Crud">Cadastrar Dados</h1>
+    <h3>
+        <label class="labelCrud" for="txtnome">Nome:</label>
+        <input class="txtCrud" type="text" required maxlength="40" name="txtnome" id="txtnome/"> <br></br>
+
+        <label for="email">Email:</label>
+        <input class="txtCrud" type="email" required maxlength="40" name="email" id="email"/> <br></br>
+
+        <label for="senha">Senha:</label>
+        <input class="txtCrud" type="password" required maxlength="8" name="senha" id="senha"/> <br></br>
+
+        <label for="rdsexo">Insira seu sexo:</label>
+        <input type="radio"  maxlength="1" name="rdsexo" id="rdsexof" value="f" checked/>F
+        <input type="radio"  maxlength="1" name="rdsexo" id="rdsexom" value="m"/>M
+        <input type="radio"  maxlength="1" name="rdsexo" id="rdsexoi" value="i"/>I <br></br>
+
+        <label for="datan">Insira sua data de nascimento:</label>
+        <input class="txtCrud" type="date" name="datan" id="datan"> <br></br>
+
+        <input type="submit" name="btncadas" id="btncadas" value="Cadastrar"/>
+        <input type="reset" name="btnlimpar" id="btnlimpar" value="Limpar"/>    
+        <input type="button" name="btnvoltar" id="btnvoltar" value="Voltar" onClick="location.href='lume_index.html';"/>    
+        <br><br>
+    </h3>
+    </form>
+    
+</body>
+</html>
